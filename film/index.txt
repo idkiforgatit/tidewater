@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/tidewater/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/tidewater/_next/static/chunks/240efp0d9a429.js"
+6:"/tidewater/_next/static/chunks/34ou9-vynvty_.js"
+7:"/tidewater/_next/static/chunks/31gm_qcj8jsok.js"
+8:"/tidewater/_next/static/chunks/3yzevrija2wv-.js"
+9:I[88958,["$2","$5","$6","$7","$8"],"Lost"]
+d:"/tidewater/_next/static/chunks/1u3b4xf2c49k8.js"
+e:I[63468,["$2","$d","$8"],"FilmPlayer"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+18:I[68027,["$2"],"default",1]
+:HL["/tidewater/_next/static/chunks/2oc8mye2hn1rx.css","style"]
+:HL["/tidewater/_next/static/chunks/11em1u1lan_g8.css","style"]
+:HL["/tidewater/_next/static/media/1d7209318a5cfb62-s.p.1wvhz6ut8au_x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/69f57dd9cdb7b559-s.p.1o88h9hhck-f8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/6f458592829293e4-s.p.0y28nd3s-7yx_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/7b91244d2df0c933-s.p.3pdf45eb064p1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/887092b766266a02-s.p.0v9qba889oj-0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/a61d8b8e7bd0f915-s.p.1ym-6fflcxrbh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/b599147b07b6a577-s.p.1dczacay52j98.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/ba16761fbebb1f5e-s.p.0_1wkkcc20xfh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/cc68f550ae21708a-s.p.3dosikwwiz7p4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tidewater/_next/static/media/cebebd7fd4c2c16a-s.p.0wjs26xx19okd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{}],[["$","script","script-0",{"src":"/tidewater/_next/static/chunks/1u3b4xf2c49k8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/tidewater/_next/static/chunks/3yzevrija2wv-.js","async":true,"nonce":"$undefined"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"film","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","film",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tidewater/_next/static/chunks/2oc8mye2hn1rx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/tidewater/_next/static/chunks/11em1u1lan_g8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/tidewater/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"bauE3G_variable _20UFBa_variable TFopGq_variable -tlG3W_variable A1tJQG_variable _6KqppG_variable -xLU0q_variable h-full antialiased","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{localStorage.getItem(\"tw-motion\")===\"on\"&&document.documentElement.setAttribute(\"data-motion\",\"\")}catch(e){}"}}]}],["$","body",null,{"className":"min-h-full bg-background-full text-text-primary","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L9",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[["$","link","0",{"rel":"stylesheet","href":"/tidewater/_next/static/chunks/2oc8mye2hn1rx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/tidewater/_next/static/chunks/11em1u1lan_g8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"STyDGvp7opJuSTce4rjSU"}
+b:C
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+19:I[27201,["$2"],"IconMark"]
+11:null
+17:[["$","title","0",{"children":"The film · AntiStrike · The Planktons"}],["$","meta","1",{"name":"description","content":"AntiStrike in 90 seconds: the Planktons' film for the FIRST LEGO League judges."}],["$","link","2",{"rel":"icon","href":"/tidewater/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L19","3",{}]]
