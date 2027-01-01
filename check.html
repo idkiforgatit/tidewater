@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AntiStrike · computer check</title>
+<style>
+  body { margin: 0; padding: 2rem; font: 16px/1.5 system-ui, sans-serif; color: #eaf6ff; background: #06223a; }
+  h1 { font-size: 1.4rem; margin: 0 0 1rem; }
+  table { border-collapse: collapse; }
+  td { padding: 0.35rem 1rem 0.35rem 0; border-bottom: 1px solid #1d4a6b; vertical-align: top; }
+  td:first-child { color: #9cc3df; }
+  .bad { color: #ffb36b; font-weight: 600; }
+  p { max-width: 40rem; }
+</style>
+</head>
+<body>
+<h1>Computer check: take a screenshot of this page</h1>
+<table id="t"></table>
+<p id="why"></p>
+<script>
+  // what the browser tells the site about this computer: a reduced-motion request comes from Windows, not the site
+  const q = (m) => matchMedia(m).matches;
+  let gpu = "unknown";
+  try { const g = document.createElement("canvas").getContext("webgl2") || document.createElement("canvas").getContext("webgl"); const e = g.getExtension("WEBGL_debug_renderer_info"); gpu = g.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : g.RENDERER); } catch (e) {}
+  const reduce = q("(prefers-reduced-motion: reduce)");
+  let saved = "none"; try { saved = localStorage.getItem("tw-motion") || "none"; } catch (e) {}
+  const ua = navigator.userAgentData;
+  const rows = [
+    ["Asks sites for less motion", reduce ? "YES" : "no", reduce],
+    ["Site animations switch", saved === "on" ? "turned on" : "not used"],
+    ["Browser", ua ? ua.brands.filter((b) => !/Not/.test(b.brand)).map((b) => b.brand + " " + b.version).join(", ") : navigator.userAgent],
+    ["Processor threads", navigator.hardwareConcurrency],
+    ["Memory", navigator.deviceMemory ? navigator.deviceMemory + " GB or more" : "unknown"],
+    ["Graphics", gpu, /SwiftShader|Basic Render|llvmpipe/i.test(gpu)],
+    ["Screen", screen.width + " × " + screen.height + " at " + devicePixelRatio + "×"],
+    ["Asks for less data", q("(prefers-reduced-data: reduce)") || navigator.connection?.saveData ? "YES" : "no"],
+  ];
+  for (const [k, v, bad] of rows) document.getElementById("t").insertRow().innerHTML = `<td>${k}</td><td class="${bad ? "bad" : ""}">${String(v).replace(/</g, "&lt;")}</td>`;
+  document.getElementById("why").textContent = reduce
+    ? "Windows on this computer has animations turned off. That happens when Settings > Accessibility > Visual effects > Animation effects is off, when System Properties > Performance Options is set to \"Adjust for best performance\", when a school or office IT policy sets either one, or on some remote or virtual desktops."
+    : "This computer does not ask for less motion, so the site plays its animations.";
+</script>
+</body>
+</html>
